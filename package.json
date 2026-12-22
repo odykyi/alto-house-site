@@ -1,0 +1,7 @@
+{
+  "name": "alto-house-site",
+  "private": true,
+  "scripts": {
+    "build": "rm -rf dist && mkdir dist && cp -r index.html files dist/"
+  }
+}
